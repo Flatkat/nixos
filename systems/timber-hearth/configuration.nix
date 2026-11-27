@@ -91,6 +91,7 @@
     #unstable.dorion
     gearlever
     custom-pkgs.helium-browser
+    stremio-linux-shell
 
     # Need for class
     mysql-workbench
