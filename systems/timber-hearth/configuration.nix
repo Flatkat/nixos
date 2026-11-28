@@ -192,9 +192,10 @@
   };
 
   programs.steam.enable = true;
-  programs.steam.package = custom-pkgs.millenium-steam.override { # I will learn how to make flakes, someday
+  programs.steam.package = pkgs.steam.override { # I will learn how to make flakes, someday
   extraPkgs = pkgs': with pkgs'; [
-      libice # OpenUtau Beta
+      libice # Ryubing Canary and OpenUtau Beta
+      libsm # Ryubing Canary
       # Add other libraries as needed
     ];
   };
