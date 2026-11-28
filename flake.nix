@@ -17,6 +17,9 @@
       url = "github:klof44/DuckGameRebuilt-Nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    millenium = {
+      url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
+    };
   };
 
   outputs = {
@@ -51,10 +54,12 @@
     zen-browser = inputs.zen-browser.packages."${system}".default;
     helium-browser = inputs.helium-browser.packages."${system}".default;
     duck-game-rebuilt = inputs.DuckGameRebuilt.packages."${system}".default;
+    millenium-steam = inputs.millenium.packages."${system}".default;
     custom-pkgs = {
       inherit zen-browser;
       inherit helium-browser;
       inherit duck-game-rebuilt;
+      inherit millenium-steam;
       };
   in {
     nixosConfigurations = {
