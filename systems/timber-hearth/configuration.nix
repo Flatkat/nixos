@@ -92,6 +92,7 @@
     gearlever
     custom-pkgs.helium-browser
     stremio-linux-shell
+    motrix-next
 
     # Need for class
     mysql-workbench
