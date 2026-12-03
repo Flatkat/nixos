@@ -1,4 +1,5 @@
 {
+  lib,
   pkgs,
   unstable,
   self,
@@ -42,6 +43,7 @@
   ];
 
   services.displayManager.sddm.enable = true; #TODO: Move displaymanagers to separate modules
+  services.displayManager.defaultSession = lib.mkForce "plasma"; #! maintainers be funi fr
   security.pam.services.environment.kwallet.enable = true;
 
   services.syncthing.enable = false;
@@ -92,7 +94,7 @@
     gearlever
     custom-pkgs.helium-browser
     stremio-linux-shell
-    motrix-next
+    #motrix-next
 
     # Need for class
     mysql-workbench
