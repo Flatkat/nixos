@@ -173,12 +173,12 @@
   services.cloudflare-warp.enable = true;
 
   nixpkgs.config.android_sdk.accept_license = true;
-
+/*
   services.espanso = {
     enable = true;
     package = pkgs.espanso-wayland;
   };
-
+*/
   i18n.inputMethod = {
     type = "fcitx5";
     enable = true;
