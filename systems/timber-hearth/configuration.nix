@@ -153,6 +153,7 @@
     ffmpeg
     yt-dlp
     pnpm
+    unstable.wl-freeze
 
     # Shell
     fish
