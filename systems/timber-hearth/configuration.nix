@@ -36,11 +36,6 @@
       niri.enable = true;
     };
   };
-  
-  #!Remove whenever bitwarden-desktop updates
-  nixpkgs.config.permittedInsecurePackages = [
-    "electron-39.8.10" #!WHY DONT YOU WORK YOU WERE WORKING BEFORE
-  ];
 
   services.displayManager.sddm.enable = true; #TODO: Move displaymanagers to separate modules
   services.displayManager.defaultSession = lib.mkForce "plasma"; #! maintainers be funi fr
@@ -63,21 +58,21 @@
     unstable.vesktop
     thunderbird
     gimp3
-    unstable.vscode-fhs #! it broke lol
+    vscode-fhs
     qbittorrent
     ungoogled-chromium
     unstable.signal-desktop
     kdePackages.filelight
     libreoffice
     zapzap
-    bitwarden-desktop #!!!
+    bitwarden-desktop
     unstable.bitwarden-cli
     proton-vpn
     bottles
     godot
     unstable.vicinae
     ente-auth
-    jetbrains.idea #!!!
+    jetbrains.idea
     pear-desktop
     kdePackages.kamoso
     unstable.beeper
@@ -90,11 +85,11 @@
     quickgui
     spice
     obs-studio
-    #unstable.dorion
+    dorion
     gearlever
     custom-pkgs.helium-browser
     stremio-linux-shell
-    #motrix-next
+    rayburst
 
     # Need for class
     mysql-workbench
@@ -105,9 +100,9 @@
     dia
 
     #Gayms :3
-    unstable.eden
+    eden
     pcsx2
-    unstable.dolphin-emu
+    dolphin-emu
     #emulationstation-de
     owmods-gui
     protonup-qt
@@ -117,8 +112,8 @@
     gale
     unstable.prismlauncher
     unstable.heroic
-    unstable.rpcs3 #! replace w AppImage, make a flake repackaging the AppImage maybe
-    unstable.itch
+    rpcs3 #! replace w AppImage, make a flake repackaging the AppImage maybe
+    itch
     rusty-psn-gui
     cemu
     melonds
@@ -153,9 +148,9 @@
     spicetify-cli
     android-tools
     ffmpeg
-    yt-dlp
+    unstable.yt-dlp
     pnpm
-    unstable.wl-freeze
+    wl-freeze
 
     # Shell
     fish
