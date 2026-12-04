@@ -89,7 +89,7 @@
     gearlever
     custom-pkgs.helium-browser
     stremio-linux-shell
-    rayburst
+    unstable.rayburst
 
     # Need for class
     mysql-workbench
