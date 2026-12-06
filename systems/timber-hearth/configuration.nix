@@ -173,6 +173,7 @@
   services.cloudflare-warp.enable = true;
 
   nixpkgs.config.android_sdk.accept_license = true;
+
 /*
   services.espanso = {
     enable = true;
@@ -197,6 +198,10 @@
       gamescope
       libice # OpenUtau Beta
     ];
+  };
+
+  specialisation.unsafe-kernel.configuration = {
+    boot.kernelParams = ["clearcpuid=umip,avx512f,pku"];
   };
 
   services.avahi = {
