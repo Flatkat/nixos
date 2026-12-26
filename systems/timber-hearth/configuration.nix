@@ -85,7 +85,7 @@
     quickgui
     spice
     obs-studio
-    dorion
+    unstable.dorion
     gearlever
     custom-pkgs.helium-browser
     stremio-linux-shell
